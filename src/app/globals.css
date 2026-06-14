@@ -261,16 +261,7 @@ button:hover {
   text-transform: uppercase;
 }
 
-.hero-kicker::after {
-  content: "";
-  display: inline-block;
-  width: 34px;
-  height: 18px;
-  margin-left: 12px;
-  border-top: 3px solid var(--brand);
-  border-right: 3px solid var(--brand);
-  transform: skew(-18deg) translateY(4px);
-}
+
 
 .eyebrow {
   display: inline-block;
