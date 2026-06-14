@@ -1,65 +1,132 @@
-import Image from "next/image";
+import { SiteHeader, SiteFooter } from "./components/SiteShell";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <>
+      <SiteHeader />
+      <main className="content-wrapper">
+        <section className="page-hero">
+          <div className="hero-content">
+            <p className="eyebrow">Digital growth made simple</p>
+            <h1>
+              Grow Your Business with <span>Digital Solutions</span>
+            </h1>
+            <p className="hero-copy">
+              We help businesses grow with powerful digital marketing,
+              creative designing, and unique digital gift solutions.
+            </p>
+            <div className="hero-actions">
+              <a href="/services/" className="btn-primary">
+                Explore Services
+              </a>
+              <a href="/contact-us/" className="btn-secondary">
+                Contact Us
+              </a>
+            </div>
+          </div>
+          <div className="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
+              alt="Digital marketing and design"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+          </div>
+        </section>
+
+        <section className="section-block">
+          <div className="section-header">
+            <h2>Our Services</h2>
+            <p>
+              Powerful digital services that help your brand stand out and grow
+              online.
+            </p>
+          </div>
+          <div className="services-grid">
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+                alt="Digital Marketing"
+              />
+              <h3>Digital Marketing</h3>
+              <p>
+                Boost your brand visibility with SEO, social media marketing,
+                and targeted advertising strategies.
+              </p>
+            </article>
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800"
+                alt="Creative Designing"
+              />
+              <h3>Creative Designing</h3>
+              <p>
+                Get stunning designs including posters, logos, and branding
+                materials.
+              </p>
+            </article>
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800"
+                alt="Digital Gifts"
+              />
+              <h3>Digital Gifts</h3>
+              <p>
+                Make moments special with digital invitations, video reels, and
+                personalized gift designs.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section className="about-block section-block">
+          <div className="about-layout">
+            <div className="about-image">
+              <img
+                src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=900"
+                alt="Creative digital work"
+              />
+            </div>
+            <div className="about-text">
+              <p className="eyebrow">About Us</p>
+              <h2>DigitalWorldByMehak</h2>
+              <p>
+                DigitalWorldByMehak is your one-stop solution for all digital
+                needs. From marketing and branding to creative digital gifts,
+                we deliver quality services that help your business grow online.
+              </p>
+              <a href="/about-us/" className="btn-primary">
+                Learn More
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section className="contact-preview section-block">
+          <div className="section-header">
+            <h2>Contact Us</h2>
+            <p>
+              Have a project in mind? Let’s connect and create something amazing
+              together.
+            </p>
+          </div>
+          <div className="contact-layout">
+            <div className="contact-info">
+              <p>
+                <strong>Email:</strong> sainimehak073@gmail.com
+              </p>
+              <p>
+                <strong>Phone:</strong> +91 8950572345
+              </p>
+              <p>
+                <strong>Location:</strong> India
+              </p>
+            </div>
+            <a href="/contact-us/" className="btn-secondary">
+              Send a Message
+            </a>
+          </div>
+        </section>
       </main>
-    </div>
+      <SiteFooter />
+    </>
   );
 }
