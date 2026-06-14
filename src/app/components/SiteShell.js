@@ -77,14 +77,14 @@ export function SiteHeader() {
           ref={navRef}
           className={`site-nav ${menuOpen ? "open" : ""}`}
         >
-          <button
+          {/* <button
             type="button"
             className="nav-close"
             aria-label="Close navigation"
             onClick={() => setMenuOpen(false)}
           >
             ✕
-          </button>
+          </button> */}
 
           <ul>
             {navLinks.map((link) => (
