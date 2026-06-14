@@ -8,24 +8,83 @@ export default function Home() {
       <main className="home-page">
         <section className="page-hero">
           <div className="hero-content">
+            <p className="hero-kicker">Digital solutions that drive growth</p>
             <h1>
-              Grow Your Business with <span>Digital Solutions</span>
+              Digital Services That Build <span>Your Business</span>
             </h1>
             <p className="hero-copy">
-              We help businesses grow with powerful digital marketing,
-              creative designing, and unique digital gift solutions.
+              We help brands grow online with modern websites, powerful
+              marketing strategies and creative digital solutions that deliver
+              real results.
             </p>
             <div className="hero-actions">
               <a href="/services/" className="btn-primary">
                 Explore Services
               </a>
+              {/* <a href="/contact-us/" className="btn-secondary hero-outline">
+                Watch Intro
+              </a> */}
             </div>
           </div>
-          <div className="hero-image">
-            <img
-              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900"
-              alt="Digital marketing and design"
-            />
+          <div className="hero-visual" aria-label="Digital services dashboard preview">
+            <div className="visual-ring" />
+            <div className="plant-shape">
+              <span />
+              <span />
+              <span />
+            </div>
+            <div className="floating-card design-card">
+              <span className="mini-window" />
+              <p>Website<br />Design</p>
+            </div>
+            <div className="floating-card marketing-card">
+              <span className="megaphone" />
+              <p>Digital<br />Marketing</p>
+              <div className="mini-bars">
+                <span />
+                <span />
+                <span />
+                <span />
+              </div>
+            </div>
+            <div className="floating-card seo-card">
+              <span className="search-icon" />
+              <p>SEO Optimization</p>
+              <div className="line-chart">
+                <span />
+                <span />
+                <span />
+              </div>
+            </div>
+            <div className="floating-card analytics-card">
+              <p>Growth Analytics</p>
+              <strong>+120%</strong>
+              <span>Growth</span>
+              <div className="analytics-bars">
+                <i />
+                <i />
+                <i />
+                <i />
+              </div>
+            </div>
+            <div className="laptop">
+              <div className="laptop-screen">
+                <div className="screen-nav">
+                  <strong> </strong>
+                  <span>Home</span>
+                  <span>About</span>
+                  <span>Services</span>
+                  <span>Contact</span>
+                </div>
+                <div className="screen-copy">
+                  <h2>We build digital experiences that <span>convert</span></h2>
+                  <p>Strategy. Design. Development. Marketing.</p>
+                  <button type="button">Get Started</button>
+                </div>
+                <div className="purple-wave" />
+              </div>
+              <div className="laptop-base" />
+            </div>
           </div>
         </section>
 
@@ -67,6 +126,39 @@ export default function Home() {
                 reels, and personalized gift designs.
               </p>
             </article>
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=800"
+                alt="SEO Optimization"
+              />
+              <h3>SEO & Analytics</h3>
+              <p>
+                Rank higher on search engines and drive organic traffic to your
+                website with our proven SEO strategies and data-driven analytics.
+              </p>
+            </article>
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800"
+                alt="Social Media Management"
+              />
+              <h3>Social Media Management</h3>
+              <p>
+                Engage your audience and build a loyal community with our
+                comprehensive social media management and content creation.
+              </p>
+            </article>
+            <article className="card">
+              <img
+                src="https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=800"
+                alt="Brand Strategy"
+              />
+              <h3>Brand Strategy</h3>
+              <p>
+                Develop a strong, cohesive brand identity that resonates with your
+                target audience and sets you apart from the competition.
+              </p>
+            </article>
           </div>
         </section>
 
@@ -84,6 +176,13 @@ export default function Home() {
                 DigitalWorldByMehak is your one-stop solution for all digital
                 needs. From marketing and branding to creative digital gifts,
                 we deliver quality services that help your business grow online.
+              </p>
+              <p style={{ marginTop: "15px" }}>
+                We believe in turning your vision into a digital reality. With a passion
+                for creativity and innovation, our team ensures every project is handled
+                with utmost dedication. Whether you're a startup looking for a strong
+                launch or an established brand aiming to scale, we have the right tools
+                and expertise to make it happen.
               </p>
             </div>
           </div>
