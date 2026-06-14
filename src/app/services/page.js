@@ -4,10 +4,9 @@ export default function ServicesPage() {
   return (
     <>
       <SiteHeader />
-      <main className="content-wrapper">
-        <section className="page-hero">
+      <main className="services-page">
+        <section className="services-hero page-hero">
           <div className="hero-content">
-            <p className="eyebrow">Services</p>
             <h1>
               Our <span>Services</span>
             </h1>
@@ -19,7 +18,7 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        <section className="section-block">
+        <section className="services-list section-block">
           <div className="services-grid">
             <article className="card">
               <img
@@ -56,28 +55,29 @@ export default function ServicesPage() {
             <article className="card">
               <img
                 src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800"
-                alt="Branding"
+                alt="SMM"
               />
-              <h3>Branding</h3>
-              <p>Complete brand identity creation with creative strategy.</p>
+              <h3>SMM</h3>
+              <p>Social media management to grow your reach and engagement.</p>
             </article>
             <article className="card">
               <img
                 src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800"
-                alt="Content Creation"
+                alt="PPC"
               />
-              <h3>Content Creation</h3>
-              <p>Engaging content for social media and marketing campaigns.</p>
+              <h3>PPC</h3>
+              <p>Paid ad campaigns focused on leads, traffic, and conversions.</p>
             </article>
           </div>
         </section>
 
-        <section className="extra-section">
+        <section className="extra-section extra">
           <h2>Why Choose DigitalWorldByMehak?</h2>
           <p>
             We combine creativity, strategy, and technology to deliver results
             that matter. Our focus is on building long-term relationships and
-            helping businesses succeed in the digital world.
+            helping businesses succeed in the digital world with innovative and
+            affordable solutions.
           </p>
         </section>
       </main>

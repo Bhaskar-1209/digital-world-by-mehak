@@ -1,13 +1,13 @@
 import { SiteHeader, SiteFooter } from "./components/SiteShell";
+import { ContactForm } from "./components/ContactForm";
 
 export default function Home() {
   return (
     <>
       <SiteHeader />
-      <main className="content-wrapper">
+      <main className="home-page">
         <section className="page-hero">
           <div className="hero-content">
-            <p className="eyebrow">Digital growth made simple</p>
             <h1>
               Grow Your Business with <span>Digital Solutions</span>
             </h1>
@@ -18,9 +18,6 @@ export default function Home() {
             <div className="hero-actions">
               <a href="/services/" className="btn-primary">
                 Explore Services
-              </a>
-              <a href="/contact-us/" className="btn-secondary">
-                Contact Us
               </a>
             </div>
           </div>
@@ -35,10 +32,6 @@ export default function Home() {
         <section className="section-block">
           <div className="section-header">
             <h2>Our Services</h2>
-            <p>
-              Powerful digital services that help your brand stand out and grow
-              online.
-            </p>
           </div>
           <div className="services-grid">
             <article className="card">
@@ -59,8 +52,8 @@ export default function Home() {
               />
               <h3>Creative Designing</h3>
               <p>
-                Get stunning designs including posters, logos, and branding
-                materials.
+                Get stunning designs including posters, logos, visiting cards,
+                and branding materials.
               </p>
             </article>
             <article className="card">
@@ -70,8 +63,8 @@ export default function Home() {
               />
               <h3>Digital Gifts</h3>
               <p>
-                Make moments special with digital invitations, video reels, and
-                personalized gift designs.
+                Make moments special with digital invitations, birthday videos,
+                reels, and personalized gift designs.
               </p>
             </article>
           </div>
@@ -86,16 +79,12 @@ export default function Home() {
               />
             </div>
             <div className="about-text">
-              <p className="eyebrow">About Us</p>
-              <h2>DigitalWorldByMehak</h2>
+              <h2>About Us</h2>
               <p>
                 DigitalWorldByMehak is your one-stop solution for all digital
                 needs. From marketing and branding to creative digital gifts,
                 we deliver quality services that help your business grow online.
               </p>
-              <a href="/about-us/" className="btn-primary">
-                Learn More
-              </a>
             </div>
           </div>
         </section>
@@ -103,27 +92,8 @@ export default function Home() {
         <section className="contact-preview section-block">
           <div className="section-header">
             <h2>Contact Us</h2>
-            <p>
-              Have a project in mind? Let’s connect and create something amazing
-              together.
-            </p>
           </div>
-          <div className="contact-layout">
-            <div className="contact-info">
-              <p>
-                <strong>Email:</strong> sainimehak073@gmail.com
-              </p>
-              <p>
-                <strong>Phone:</strong> +91 8950572345
-              </p>
-              <p>
-                <strong>Location:</strong> India
-              </p>
-            </div>
-            <a href="/contact-us/" className="btn-secondary">
-              Send a Message
-            </a>
-          </div>
+          <ContactForm className="home-contact-form" source="Home Page" />
         </section>
       </main>
       <SiteFooter />

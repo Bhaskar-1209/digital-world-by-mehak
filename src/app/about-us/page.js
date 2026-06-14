@@ -4,10 +4,9 @@ export default function AboutPage() {
   return (
     <>
       <SiteHeader />
-      <main className="content-wrapper">
-        <section className="page-hero">
+      <main className="about-page">
+        <section className="about-hero page-hero">
           <div className="hero-content">
-            <p className="eyebrow">About Us</p>
             <h1>
               About <span>DigitalWorldByMehak</span>
             </h1>
@@ -18,7 +17,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="section-block">
+        <section className="about-section section-block">
           <div className="about-layout">
             <div className="about-image">
               <img
@@ -43,7 +42,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="section-block mission">
+        <section className="mission section-block">
           <div className="section-header">
             <h2>Our Mission</h2>
             <p>
@@ -55,7 +54,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="section-block">
+        <section className="team section-block">
           <div className="section-header">
             <h2>Our Creative Work</h2>
           </div>
@@ -66,7 +65,7 @@ export default function AboutPage() {
                 alt="Digital Marketing"
               />
               <h3>Digital Marketing</h3>
-              <p>SEO, social media & ads.</p>
+              <p>SEO, Social Media & Ads</p>
             </article>
             <article className="card">
               <img
@@ -74,7 +73,7 @@ export default function AboutPage() {
                 alt="Creative Designing"
               />
               <h3>Creative Designing</h3>
-              <p>Posters, logos & branding.</p>
+              <p>Posters, Logos & Branding</p>
             </article>
             <article className="card">
               <img
@@ -82,7 +81,7 @@ export default function AboutPage() {
                 alt="Digital Gifts"
               />
               <h3>Digital Gifts</h3>
-              <p>Invitations, videos & reels.</p>
+              <p>Invitations, Videos & Reels</p>
             </article>
           </div>
         </section>

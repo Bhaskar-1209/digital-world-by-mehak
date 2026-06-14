@@ -103,6 +103,7 @@ export function SiteHeader() {
         <Link
           href="/contact-us/"
           className="btn-primary nav-cta"
+          onClick={() => setMenuOpen(false)}
         >
           Get Started
         </Link>
@@ -118,10 +119,22 @@ export function SiteFooter() {
         <div className="footer-grid">
           <div className="footer-column">
             <h3>DigitalWorldByMehak</h3>
-            <p>
-              Creative digital marketing, designing, and personalized digital
-              gift solutions for growing brands.
-            </p>
+            <p>Your partner for digital growth & creativity.</p>
+          </div>
+
+          <div className="footer-column">
+            <h3>Services</h3>
+            <ul>
+              <li>
+                <Link href="/services/">Marketing</Link>
+              </li>
+              <li>
+                <Link href="/services/">Designing</Link>
+              </li>
+              <li>
+                <Link href="/services/">Digital Gifts</Link>
+              </li>
+            </ul>
           </div>
 
           <div className="footer-column">
@@ -136,30 +149,14 @@ export function SiteFooter() {
           </div>
 
           <div className="footer-column">
-            <h3>Services</h3>
-            <ul>
-              <li>
-                <Link href="/services/">Digital Marketing</Link>
-              </li>
-              <li>
-                <Link href="/services/">Creative Designing</Link>
-              </li>
-              <li>
-                <Link href="/services/">Digital Gifts</Link>
-              </li>
-            </ul>
-          </div>
-
-          <div className="footer-column">
             <h3>Contact</h3>
-            <p>sainimehak073@gmail.com</p>
-            <p>+91 8950572345</p>
-            <p>India</p>
+            <p>Email: mehaksaini1343@gmail.com</p>
+            <p>Phone: +91 8950572345</p>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>Copyright 2026 DigitalWorldByMehak. All rights reserved.</p>
+          <p>Copyright 2026 DigitalWorldByMehak | All Rights Reserved</p>
         </div>
       </div>
     </footer>
