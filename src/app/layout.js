@@ -31,7 +31,9 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.png?v=2" />
         <link rel="shortcut icon" href="/favicon.png?v=2" />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col" suppressHydrationWarning>
+        {children}
+      </body>
     </html>
   );
 }
